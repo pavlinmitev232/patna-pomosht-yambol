@@ -1,0 +1,10 @@
+.netlify
+# Temporary research dumps (not needed in repo)
+old-site.html
+old-site-eu.html
+old-eu-gallery.html
+comp-*.html
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
